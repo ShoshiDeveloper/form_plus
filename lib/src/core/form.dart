@@ -28,8 +28,10 @@ class FormPlus extends StatefulWidget {
 }
 
 class FormPlusState extends State<FormPlus> {
+  @internal
   final fields = <FormFieldPlusState>[];
 
+  @internal
   void register(FormFieldPlusState formField) {
     fields.add(formField);
   }
@@ -45,6 +47,7 @@ class FormPlusState extends State<FormPlus> {
   }
 
   @override
+  @internal
   Widget build(BuildContext context) {
     return FormPlusScope(formState: this, child: widget.child);
   }

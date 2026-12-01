@@ -1,3 +1,5 @@
+## 0.1.4
+- [FIX] FormPlusState is public now
 ## 0.1.0
 - [MEW] field context for call updateValue() from formField component
 - [NEW] ForceErrorValidator
